@@ -1,5 +1,5 @@
 .what-is-event {
-  background: linear-gradient(135deg, rgba(0, 60, 148, 0.03) 0%, rgba(217, 124, 47, 0.03) 100%);
+  background: transparent;
   position: relative;
 }
 
@@ -12,7 +12,7 @@
 .big-text {
   font-size: 32px;
   font-weight: 700;
-  color: var(--primary-blue);
+  color: #ffffff;
   margin-bottom: 20px;
   line-height: 1.4;
 }
@@ -25,7 +25,7 @@
 }
 
 .big-text.emphasis {
-  color: var(--text-dark);
+  color: rgba(255, 255, 255, 0.9);
   font-weight: 600;
 }
 
@@ -47,7 +47,7 @@
 
 .description {
   font-size: 24px;
-  color: var(--text-dark);
+  color: rgba(255, 255, 255, 0.95);
   margin-bottom: 15px;
   font-weight: 500;
   line-height: 1.6;
@@ -61,7 +61,7 @@
 
 .description.emphasis {
   font-weight: 700;
-  color: var(--primary-blue);
+  color: #ffffff;
   font-size: 26px;
   margin-top: 20px;
 }

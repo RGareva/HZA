@@ -1,5 +1,5 @@
 .tickets-section {
-  background: linear-gradient(to bottom, #ffffff 0%, rgba(0, 60, 148, 0.02) 50%, rgba(248, 189, 99, 0.05) 100%);
+  background: transparent;
 }
 
 .tickets-header {
@@ -10,7 +10,7 @@
 
 .tickets-intro {
   font-size: 26px;
-  color: var(--primary-blue);
+  color: #ffffff;
   font-weight: 700;
   margin: 20px 0;
   line-height: 1.5;
@@ -24,7 +24,7 @@
 
 .tickets-subtitle {
   font-size: 22px;
-  color: var(--text-dark);
+  color: rgba(255, 255, 255, 0.9);
   font-weight: 600;
   margin: 15px 0 30px;
 }
@@ -37,7 +37,7 @@
 
 .tickets-offer {
   font-size: 24px;
-  color: var(--primary-orange);
+  color: var(--secondary-yellow);
   font-weight: 800;
   margin-top: 30px;
 }

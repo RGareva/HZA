@@ -1,45 +1,40 @@
 .about-philip {
-  background: linear-gradient(135deg, rgba(0, 60, 148, 0.05) 0%, rgba(248, 189, 99, 0.05) 100%);
+  background: transparent;
 }
 
 .about-content {
-  max-width: 1000px;
+  max-width: 1200px;
   margin: 0 auto;
+  display: grid;
+  gap: 50px;
+  align-items: center;
 }
 
-.philip-card {
-  background: #ffffff;
-  padding: 60px;
-  border-radius: 24px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
-  border-top: 6px solid var(--primary-orange);
-}
-
-@media (max-width: 768px) {
-  .philip-card {
-    padding: 30px 25px;
+@media (min-width: 992px) {
+  .about-content {
+    grid-template-columns: 400px 1fr;
   }
 }
 
-.philip-image-container {
-  width: 200px;
-  height: 200px;
-  margin: 0 auto 30px;
-  border-radius: 50%;
-  overflow: hidden;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
-  border: 5px solid var(--secondary-yellow);
-}
-
-.philip-photo {
+.philip-image-large {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  max-width: 400px;
+  margin: 0 auto;
 }
 
-.greeting {
-  text-align: center;
-  margin-bottom: 40px;
+.philip-photo-large {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.philip-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 60px;
+  border-radius: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  border-top: 6px solid var(--primary-orange);
 }
 
 .greeting h3 {

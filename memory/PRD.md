@@ -1,27 +1,32 @@
 # Business Restart Event - Landing Page PRD
 
 ## Problem Statement
-Създаване на модерна, responsive landing page за събитието Business Restart на Haivazian Academy. Страницата трябва да бъде визуално впечатляваща с анимации и да конвертира посетители в регистрации.
+Създаване на модерна, responsive landing page за събитието Business Restart на Haivazian Academy с тъмносиньо градиент фон и отличен контраст.
 
-## Latest Updates (14 Dec 2024 - Round 2)
+## Latest Updates (14 Dec 2024 - Round 3)
 
-### New Changes Implemented:
-1. ✅ Премахната секция "Представям Ти Системата за Оперативна Автономност"
-2. ✅ Header: Тъмносин фон (#003c94) с бели букви за компанията
-3. ✅ Центрирани карти в секции "ЗА ТЕБ" и "НЕ Е ЗА ТЕБ"
-4. ✅ About Philip: Снимка вкарана в заоблена кутия (200px кръгла с жълта рамка)
-5. ✅ FAQ: Разширени отстояния между таб (20px margin-bottom)
-6. ✅ Footer: Оправено и центрирано лого (без filter)
-7. ✅ Билетни бутони: Бял текст за всички бутони (като VIP)
-8. ✅ Обновено лого навсякъде (Header и Footer)
+### Major Design Overhaul:
+1. ✅ Тъмносиньо градиент фон за цялата страница (#001f3f → #003c94 → #002a5c)
+2. ✅ Бели текстове за отличен контраст на тъмния фон
+3. ✅ About Philip: Пълноразмерна снимка отляво (400px) с grid layout
+4. ✅ FAQ: Големи бели карти с зелени стрелки (#00d4aa)
+5. ✅ По-добро spacing в FAQ (25px margin-bottom)
+
+### Color Scheme:
+- Background: Dark blue gradient (#001f3f, #003c94, #002a5c)
+- Primary text: White (#ffffff)
+- Secondary text: rgba(255,255,255,0.9)
+- Headings: White with text-shadow
+- Cards: White with rgba(255,255,255,0.95)
+- FAQ arrows: Green (#00d4aa)
 
 ### Visual Changes:
-- Header: Dark blue (#003c94) background, white text, new logo
-- Cards: Centered with max-width 500px
-- Philip section: Round avatar (200px) with yellow border
-- FAQ: Better spacing (20px between items)
-- Tickets: All buttons now have white text
-- Footer: New logo without filter
+- All sections transparent background
+- White text throughout
+- Enhanced shadows for better depth
+- Philip photo: Full size (400px wide) left of text
+- FAQ: Larger white cards (40px padding)
+- Better contrast everywhere
 
 ## Tech Stack
 - Frontend: React 19 with CSS
@@ -31,23 +36,24 @@
 - Video: Wistia embed, YouTube carousel
 
 ## Sections:
-1. ✅ Header (sticky, dark blue)
-2. ✅ Hero
+1. ✅ Header (dark blue #003c94)
+2. ✅ Hero (white text on gradient)
 3. ✅ Video Section
-4. ✅ What Is Event
+4. ✅ What Is Event (white text)
 5. ✅ For You (centered cards)
 6. ✅ Not For You (centered cards)
-7. ✅ About Philip (with round photo)
-8. ✅ Tickets (white text buttons)
+7. ✅ About Philip (full size image left)
+8. ✅ Tickets (white text)
 9. ✅ Testimonials
-10. ✅ FAQ (better spacing)
+10. ✅ FAQ (white cards, green arrows)
 11. ✅ Final CTA
-12. ✅ Footer (new logo)
+12. ✅ Footer
 
-## Assets:
-- New Logo: https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/j1r8bwun_Asset%208%40400x.png
-- Philip Photo: https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/nir6wfop_b3748e66-493e-4060-988d-b4a8acc8bf44.png
+## Responsive:
+- Desktop: Perfect gradient background
+- Tablet: Adapted grid layouts
+- Mobile: Single column, full width
 
 ## Next Steps:
 - Client to add payment URLs
-- Optional: Google Analytics
+- Ready to launch! 🚀

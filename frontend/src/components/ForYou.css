@@ -1,0 +1,86 @@
+.for-you {
+  background: linear-gradient(to bottom, #ffffff 0%, rgba(0, 60, 148, 0.02) 100%);
+}
+
+.intro-text {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.8;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .intro-text {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+}
+
+.checkpoints {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .checkpoints {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.checkpoint {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.checkpoint:hover {
+  border-color: var(--secondary-yellow);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.check-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--secondary-yellow);
+  color: var(--primary-blue);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.checkpoint p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin: 0;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .checkpoint {
+    padding: 20px;
+  }
+
+  .checkpoint p {
+    font-size: 16px;
+  }
+
+  .check-icon {
+    width: 36px;
+    height: 36px;
+  }
+}

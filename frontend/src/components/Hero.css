@@ -1,0 +1,189 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 120px 0 80px;
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+}
+
+.gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, 
+    rgba(0, 60, 148, 0.05) 0%, 
+    rgba(248, 189, 99, 0.1) 50%, 
+    rgba(217, 124, 47, 0.05) 100%
+  );
+}
+
+.pattern-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.03;
+  background-image: 
+    repeating-linear-gradient(45deg, transparent, transparent 35px, var(--primary-blue) 35px, var(--primary-blue) 36px),
+    repeating-linear-gradient(-45deg, transparent, transparent 35px, var(--primary-orange) 35px, var(--primary-orange) 36px);
+}
+
+.hero-content {
+  text-align: center;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 800;
+  color: var(--primary-blue);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+}
+
+.hero-subtitle {
+  font-size: 64px;
+  font-weight: 900;
+  color: var(--primary-orange);
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .hero-subtitle {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-subtitle {
+    font-size: 32px;
+  }
+}
+
+.hero-description {
+  font-size: 24px;
+  color: var(--text-dark);
+  margin-bottom: 50px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .hero-description {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+}
+
+.hero-divider {
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-orange), var(--secondary-yellow));
+  margin: 0 auto 50px;
+  border-radius: 2px;
+}
+
+.hero-problem {
+  margin-bottom: 50px;
+}
+
+.hero-problem h3 {
+  font-size: 28px;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .hero-problem h3 {
+    font-size: 20px;
+  }
+}
+
+.hero-problem .highlight {
+  color: var(--primary-orange);
+  font-weight: 800;
+  font-size: 32px;
+  margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+  .hero-problem .highlight {
+    font-size: 22px;
+  }
+}
+
+.hero-pain-points {
+  display: grid;
+  gap: 20px;
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.pain-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-orange);
+  transition: all 0.3s ease;
+}
+
+.pain-point:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateX(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.pain-point .bullet {
+  color: var(--primary-orange);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pain-point p {
+  font-size: 18px;
+  color: var(--text-dark);
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .pain-point p {
+    font-size: 16px;
+  }
+}

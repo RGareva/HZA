@@ -1,0 +1,82 @@
+.not-for-you {
+  background: linear-gradient(135deg, rgba(217, 124, 47, 0.05) 0%, rgba(248, 189, 99, 0.08) 100%);
+}
+
+.not-checkpoints {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  gap: 25px;
+}
+
+@media (min-width: 768px) {
+  .not-checkpoints {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.not-checkpoint {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  border: 2px solid rgba(217, 124, 47, 0.2);
+  transition: all 0.3s ease;
+}
+
+.not-checkpoint:hover {
+  border-color: var(--primary-orange);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(217, 124, 47, 0.15);
+  background: #ffffff;
+}
+
+.x-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--primary-orange);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.not-checkpoint p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin: 0;
+  font-weight: 600;
+}
+
+.not-checkpoint .sub-text {
+  font-size: 15px;
+  font-weight: 500;
+  color: #666;
+  font-style: italic;
+  display: block;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .not-checkpoint {
+    padding: 20px;
+  }
+
+  .not-checkpoint p {
+    font-size: 16px;
+  }
+
+  .not-checkpoint .sub-text {
+    font-size: 14px;
+  }
+
+  .x-icon {
+    width: 36px;
+    height: 36px;
+  }
+}

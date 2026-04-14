@@ -15,6 +15,10 @@
   right: 0;
   bottom: 0;
   z-index: -1;
+  background-image: url(https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg?auto=compress&cs=tinysrgb&w=1920);
+  background-size: cover;
+  background-position: center center;
+  filter: brightness(0.35) saturate(1.1);
 }
 
 .gradient-overlay {
@@ -23,9 +27,10 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, 
-    rgba(0, 60, 148, 0.05) 0%, 
-    rgba(248, 189, 99, 0.1) 50%, 
+  background: linear-gradient(
+    135deg,
+    rgba(0, 60, 148, 0.05) 0%,
+    rgba(248, 189, 99, 0.1) 50%,
     rgba(217, 124, 47, 0.05) 100%
   );
 }
@@ -37,9 +42,21 @@
   right: 0;
   bottom: 0;
   opacity: 0.03;
-  background-image: 
-    repeating-linear-gradient(45deg, transparent, transparent 35px, var(--primary-blue) 35px, var(--primary-blue) 36px),
-    repeating-linear-gradient(-45deg, transparent, transparent 35px, var(--primary-orange) 35px, var(--primary-orange) 36px);
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 35px,
+      var(--primary-blue) 35px,
+      var(--primary-blue) 36px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 35px,
+      var(--primary-orange) 35px,
+      var(--primary-orange) 36px
+    );
 }
 
 .hero-content {
@@ -108,7 +125,11 @@
 .hero-divider {
   width: 120px;
   height: 4px;
-  background: linear-gradient(90deg, var(--primary-orange), var(--secondary-yellow));
+  background: linear-gradient(
+    90deg,
+    var(--primary-orange),
+    var(--secondary-yellow)
+  );
   margin: 0 auto 50px;
   border-radius: 2px;
 }

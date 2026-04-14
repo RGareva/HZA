@@ -10,6 +10,10 @@
   right: 0;
   bottom: 0;
   z-index: -1;
+  background-image: url(https://images.pexels.com/photos/2747449/pexels-photo-2747449.jpeg?auto=compress&cs=tinysrgb&w=1920);
+  background-size: cover;
+  background-position: center center;
+  filter: brightness(0.45) saturate(1.2);
 }
 
 .cta-background .gradient-overlay {
@@ -18,8 +22,9 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, 
-    rgba(0, 60, 148, 0.08) 0%, 
+  background: linear-gradient(
+    135deg,
+    rgba(0, 60, 148, 0.08) 0%,
     rgba(217, 124, 47, 0.08) 50%,
     rgba(248, 189, 99, 0.08) 100%
   );
@@ -87,7 +92,7 @@
 
 .final-cta-button {
   background: var(--primary-orange);
-  color: var(--primary-blue);
+  color: var(--white);
   border: none;
   padding: 25px 80px;
   font-size: 28px;

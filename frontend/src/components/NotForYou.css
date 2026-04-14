@@ -19,6 +19,7 @@
 
 .not-checkpoint {
   display: flex;
+  align-items: center;
   gap: 20px;
   padding: 30px;
   background: rgba(255, 255, 255, 0.9);

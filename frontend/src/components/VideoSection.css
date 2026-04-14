@@ -2,7 +2,7 @@
   background: transparent;
 }
 
-.section-title {
+/* .section-title {
   font-size: 42px;
   font-weight: 800;
   color: var(--primary-blue);
@@ -22,7 +22,7 @@
   color: var(--primary-orange);
   display: block;
   margin-top: 10px;
-}
+} */
 
 .event-details {
   display: flex;
@@ -40,6 +40,9 @@
   font-weight: 600;
   color: var(--primary-blue);
 }
+.detail-text {
+  color: var(--white);
+}
 
 @media (max-width: 768px) {
   .detail-item {
@@ -55,7 +58,7 @@
   text-align: center;
   font-size: 24px;
   font-weight: 600;
-  color: var(--text-dark);
+  color: var(--primary-orange);
   margin-bottom: 40px;
 }
 
@@ -94,7 +97,7 @@
   display: block;
   margin: 0 auto;
   background: var(--primary-orange);
-  color: var(--primary-blue);
+  color: var(--white);
   border: none;
   padding: 20px 60px;
   font-size: 24px;

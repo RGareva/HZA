@@ -7,7 +7,12 @@
   margin: 0 auto;
   display: grid;
   gap: 50px;
-  align-items: center;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 60px;
+  border-radius: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  border-top: 6px solid var(--primary-orange);
 }
 
 @media (min-width: 992px) {
@@ -15,7 +20,11 @@
     grid-template-columns: 400px 1fr;
   }
 }
-
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
 .philip-image-large {
   width: 100%;
   max-width: 400px;
@@ -28,15 +37,10 @@
   border-radius: 20px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
 }
-
-.philip-card {
-  background: rgba(255, 255, 255, 0.95);
-  padding: 60px;
-  border-radius: 24px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
-  border-top: 6px solid var(--primary-orange);
+.greeting {
+  text-align: center;
+  margin-bottom: 10px;
 }
-
 .greeting h3 {
   font-size: 38px;
   color: var(--primary-blue);
@@ -137,7 +141,11 @@
 }
 
 .mission {
-  background: linear-gradient(135deg, rgba(0, 60, 148, 0.05), rgba(217, 124, 47, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(0, 60, 148, 0.05),
+    rgba(217, 124, 47, 0.05)
+  );
   padding: 30px;
   border-radius: 16px;
   border: 2px solid var(--secondary-yellow);

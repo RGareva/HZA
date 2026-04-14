@@ -97,15 +97,21 @@
 
 .ticket-card.vip {
   border-color: var(--secondary-yellow);
-  background: linear-gradient(135deg, #ffffff 0%, rgba(248, 189, 99, 0.05) 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #fce4c0 100%);
 }
 
 .ticket-badge {
   position: absolute;
   top: -15px;
   left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 70%;
+  justify-content: center;
   transform: translateX(-50%);
-  padding: 10px 25px;
+  padding: 10px 15px;
   border-radius: 25px;
   font-weight: 800;
   font-size: 14px;
@@ -260,7 +266,11 @@
 }
 
 .ticket-button.vip-button {
-  background: linear-gradient(135deg, var(--primary-orange), var(--secondary-yellow));
+  background: linear-gradient(
+    135deg,
+    var(--primary-orange),
+    var(--secondary-yellow)
+  );
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -276,7 +286,7 @@
 
 .limited-spots {
   text-align: center;
-  margin-top: 15px;
+  margin-bottom: 15px;
   font-size: 14px;
   font-weight: 800;
   color: var(--primary-orange);

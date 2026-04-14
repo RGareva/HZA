@@ -1,36 +1,41 @@
-import React from 'react';
-import { Crown } from 'lucide-react';
-import './TicketsSection.css';
+import React from "react";
+import { Crown } from "lucide-react";
+import "./TicketsSection.css";
 
 const TicketsSection = () => {
   return (
     <section id="tickets" className="tickets-section section-padding">
       <div className="container">
         <div className="tickets-header fade-in-up">
-          <h2 className="section-title">
-            Сега трябва да вземеш решение.
-          </h2>
+          <h2 className="section-title">Сега трябва да вземеш решение.</h2>
           <p className="tickets-intro">
-            Ще трансформираш ли бизнеса си напълно или ще продължиш по същия начин?
+            Ще трансформираш ли бизнеса си напълно или ще продължиш по същия
+            начин?
           </p>
           <p className="tickets-subtitle">
             Ако избираш първото има 3 начина по които да го направиш.
           </p>
           <h3 className="tickets-offer">
-            Ето опциите с които може да се включиш на събитието "HAIVAZIAN ACADEMY RESTART"
+            Ето опциите с които може да се включиш на събитието "HAIVAZIAN
+            ACADEMY RESTART"
           </h3>
         </div>
 
         <div className="tickets-grid">
           {/* Online Access */}
-          <div className="ticket-card fade-in-up" style={{ animationDelay: '0.2s' }}>
+          <div
+            className="ticket-card fade-in-up"
+            style={{ animationDelay: "0.2s" }}
+          >
             <div className="ticket-badge basic">ОСНОВЕН</div>
             <div className="ticket-header">
               <h3 className="ticket-title">ОНЛАЙН ДОСТЪП</h3>
-              <p className="ticket-subtitle">За хората, които не могат да присъстват на живо</p>
+              <p className="ticket-subtitle">
+                За хората, които не могат да присъстват на живо
+              </p>
             </div>
             <div className="ticket-price">
-              <span className="old-price">270€</span>
+              <span className="old-price">47€</span>
               <span className="current-price">27€</span>
             </div>
             <div className="ticket-features">
@@ -57,16 +62,17 @@ const TicketsSection = () => {
           </div>
 
           {/* Standard Ticket */}
-          <div className="ticket-card featured fade-in-up" style={{ animationDelay: '0.3s' }}>
-            <div className="ticket-badge popular">
-              👑 НАЙ-ПОПУЛАРЕН 👑
-            </div>
+          <div
+            className="ticket-card featured fade-in-up"
+            style={{ animationDelay: "0.3s" }}
+          >
+            <div className="ticket-badge popular">👑 НАЙ-ПОПУЛАРЕН 👑</div>
             <div className="ticket-header">
               <h3 className="ticket-title">СТАНДАРТЕН БИЛЕТ</h3>
               <p className="ticket-subtitle">Пълното преживяване в залата</p>
             </div>
             <div className="ticket-price">
-              <span className="old-price">452€</span>
+              <span className="old-price">147€</span>
               <span className="current-price">80€</span>
             </div>
             <div className="ticket-features">
@@ -95,23 +101,26 @@ const TicketsSection = () => {
                 <span>2 нетуркинг сесии с други бизнес собственици</span>
               </div>
             </div>
-            <button className="ticket-button primary">
-              Резервирай сега
-            </button>
+            <button className="ticket-button primary">Резервирай сега</button>
           </div>
 
           {/* VIP Package */}
-          <div className="ticket-card vip fade-in-up" style={{ animationDelay: '0.4s' }}>
+          <div
+            className="ticket-card vip fade-in-up"
+            style={{ animationDelay: "0.4s" }}
+          >
             <div className="ticket-badge vip-badge-top">
               <Crown size={20} />
               VIP
             </div>
             <div className="ticket-header">
               <h3 className="ticket-title">ВИП ПАКЕТ</h3>
-              <p className="ticket-subtitle">Пълна трансформация с индивидуално внимание</p>
+              <p className="ticket-subtitle">
+                Пълна трансформация с индивидуално внимание
+              </p>
             </div>
             <div className="ticket-price">
-              <span className="old-price">1590€</span>
+              <span className="old-price">247€</span>
               <span className="current-price">147€</span>
             </div>
             <div className="ticket-features">
@@ -129,20 +138,24 @@ const TicketsSection = () => {
               </div>
               <div className="feature-item exclusive">
                 <span className="check">✔</span>
-                <span>Възможност да бъдеш един от избраните за разбор сесия (40 - 60 мин)</span>
+                <span>
+                  Възможност да бъдеш един от избраните за разбор сесия (40 - 60
+                  мин)
+                </span>
               </div>
               <div className="feature-item exclusive">
                 <span className="check">✔</span>
-                <span>Индивидуална онлайн 1:1 сесия - диагностика от 60 минути след събитието</span>
+                <span>
+                  Индивидуална онлайн 1:1 сесия - диагностика от 60 минути след
+                  събитието
+                </span>
               </div>
             </div>
+            <div className="limited-spots">⚠ САМО 10 МЕСТА НАЛИЧНИ</div>
             <button className="ticket-button vip-button">
               <Crown size={20} />
-              РЕЗЕРВИРАЙ ВИП БИЛЕТ
+              РЕЗЕРВИРАЙ ВИП
             </button>
-            <div className="limited-spots">
-              ⚠ САМО 10 МЕСТА НАЛИЧНИ
-            </div>
           </div>
         </div>
       </div>

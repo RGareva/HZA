@@ -7,11 +7,13 @@
   margin: 0 auto;
   display: grid;
   gap: 25px;
+  justify-items: center;
 }
 
 @media (min-width: 768px) {
   .not-checkpoints {
     grid-template-columns: repeat(2, 1fr);
+    justify-items: stretch;
   }
 }
 
@@ -23,6 +25,8 @@
   border-radius: 16px;
   border: 2px solid rgba(217, 124, 47, 0.2);
   transition: all 0.3s ease;
+  max-width: 500px;
+  width: 100%;
 }
 
 .not-checkpoint:hover {

@@ -23,7 +23,6 @@ function App() {
       <WhatIsEvent />
       <ForYou />
       <NotForYou />
-      <SystemSection />
       <AboutPhilip />
       <TicketsSection />
       <Testimonials />

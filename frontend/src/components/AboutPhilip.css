@@ -3,35 +3,8 @@
 }
 
 .about-content {
-  max-width: 1200px;
+  max-width: 1000px;
   margin: 0 auto;
-  display: grid;
-  gap: 50px;
-  align-items: start;
-}
-
-@media (min-width: 992px) {
-  .about-content {
-    grid-template-columns: 400px 1fr;
-  }
-}
-
-.philip-image {
-  position: relative;
-}
-
-.philip-photo {
-  width: 100%;
-  height: auto;
-  border-radius: 20px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
-}
-
-@media (max-width: 991px) {
-  .philip-image {
-    max-width: 400px;
-    margin: 0 auto;
-  }
 }
 
 .philip-card {
@@ -46,6 +19,22 @@
   .philip-card {
     padding: 30px 25px;
   }
+}
+
+.philip-image-container {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 5px solid var(--secondary-yellow);
+}
+
+.philip-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .greeting {

@@ -3,51 +3,51 @@
 ## Problem Statement
 Създаване на модерна, responsive landing page за събитието Business Restart на Haivazian Academy. Страницата трябва да бъде визуално впечатляваща с анимации и да конвертира посетители в регистрации.
 
-## Latest Updates (14 Dec 2024)
+## Latest Updates (14 Dec 2024 - Round 2)
 
-### Changes Implemented:
-1. ✅ Премахнат паралакс ефект от Hero секция (fix за припокриване при скрол)
-2. ✅ Добавена снимка на Филип Хайвазиан в About секция
-3. ✅ Променено "Хайвазиян" на "Хайвазиан" навсякъде
-4. ✅ Премахната повторната секция под билетите
-5. ✅ Преработена System секция с тъмен фон и 3 сини карти (01, 02, 03)
-6. ✅ Обновени билетни карти с badges и еднакви височини
-7. ✅ Актуализирани цени: Online 270€→27€, Standard 452€→80€, VIP 1590€→147€
+### New Changes Implemented:
+1. ✅ Премахната секция "Представям Ти Системата за Оперативна Автономност"
+2. ✅ Header: Тъмносин фон (#003c94) с бели букви за компанията
+3. ✅ Центрирани карти в секции "ЗА ТЕБ" и "НЕ Е ЗА ТЕБ"
+4. ✅ About Philip: Снимка вкарана в заоблена кутия (200px кръгла с жълта рамка)
+5. ✅ FAQ: Разширени отстояния между таб (20px margin-bottom)
+6. ✅ Footer: Оправено и центрирано лого (без filter)
+7. ✅ Билетни бутони: Бял текст за всички бутони (като VIP)
+8. ✅ Обновено лого навсякъде (Header и Footer)
 
-### Visual Enhancements:
-- System Section: Тъмен фон с background image overlay, 3 сини карти със златни номера
-- About Philip: Grid layout с снимка отляво и информация отдясно
-- Tickets: Цветни badges (ОСНОВЕН - purple, НАЙ-ПОПУЛАРЕН - green, VIP - pink)
-- Min-height на картите за еднакво подравняване
+### Visual Changes:
+- Header: Dark blue (#003c94) background, white text, new logo
+- Cards: Centered with max-width 500px
+- Philip section: Round avatar (200px) with yellow border
+- FAQ: Better spacing (20px between items)
+- Tickets: All buttons now have white text
+- Footer: New logo without filter
 
 ## Tech Stack
 - Frontend: React 19 with CSS
 - Styling: Custom CSS with animations
-- UI Components: Shadcn UI components (Accordion)
+- UI Components: Shadcn UI (Accordion)
 - Icons: Lucide React
-- Video: Wistia embed, YouTube Shorts carousel
+- Video: Wistia embed, YouTube carousel
 
-## Color Scheme
-- Primary Blue: #003c94
-- Primary Orange: #d97c2f  
-- Secondary Yellow: #f8bd63
+## Sections:
+1. ✅ Header (sticky, dark blue)
+2. ✅ Hero
+3. ✅ Video Section
+4. ✅ What Is Event
+5. ✅ For You (centered cards)
+6. ✅ Not For You (centered cards)
+7. ✅ About Philip (with round photo)
+8. ✅ Tickets (white text buttons)
+9. ✅ Testimonials
+10. ✅ FAQ (better spacing)
+11. ✅ Final CTA
+12. ✅ Footer (new logo)
 
-## Implemented Features
+## Assets:
+- New Logo: https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/j1r8bwun_Asset%208%40400x.png
+- Philip Photo: https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/nir6wfop_b3748e66-493e-4060-988d-b4a8acc8bf44.png
 
-### All Sections Working:
-- ✅ Sticky Header (no parallax issues)
-- ✅ Hero Section (fixed scrolling)
-- ✅ Video Section (Wistia embed)
-- ✅ Content Sections (For You, Not For You)
-- ✅ System Section (dark background with 3 cards)
-- ✅ About Philip (with photo)
-- ✅ Tickets Section (3 options with badges)
-- ✅ Testimonials Carousel (5 YouTube videos)
-- ✅ FAQ Accordion (6 questions)
-- ✅ Final CTA
-- ✅ Footer
-
-## Next Steps
-- Client to add actual payment URLs to ticket buttons
+## Next Steps:
+- Client to add payment URLs
 - Optional: Google Analytics
-- Optional: SEO optimization

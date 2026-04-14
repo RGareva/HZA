@@ -237,7 +237,7 @@
 
 .ticket-button.primary {
   background: var(--primary-orange);
-  color: var(--primary-blue);
+  color: #ffffff;
   box-shadow: 0 6px 20px rgba(217, 124, 47, 0.3);
 }
 
@@ -249,7 +249,7 @@
 
 .ticket-button.secondary {
   background: var(--secondary-yellow);
-  color: var(--primary-blue);
+  color: #ffffff;
   box-shadow: 0 6px 20px rgba(248, 189, 99, 0.3);
 }
 

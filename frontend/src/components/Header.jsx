@@ -25,7 +25,7 @@ const Header = () => {
       <div className="header-container">
         <div className="logo-section">
           <img 
-            src="https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/4fhchatj_Asset%208%40400x.png" 
+            src="https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/j1r8bwun_Asset%208%40400x.png" 
             alt="Haivazian Academy Logo" 
             className="logo"
           />

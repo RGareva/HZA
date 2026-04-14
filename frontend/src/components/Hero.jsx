@@ -4,20 +4,8 @@ import './Hero.css';
 const Hero = () => {
   const heroRef = useRef(null);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      if (heroRef.current) {
-        const scrolled = window.scrollY;
-        heroRef.current.style.transform = `translateY(${scrolled * 0.5}px)`;
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
-    <section className="hero" ref={heroRef}>
+    <section className="hero">
       <div className="hero-background">
         <div className="gradient-overlay"></div>
         <div className="pattern-overlay"></div>

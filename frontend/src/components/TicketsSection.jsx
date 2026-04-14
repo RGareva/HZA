@@ -24,17 +24,16 @@ const TicketsSection = () => {
         <div className="tickets-grid">
           {/* Online Access */}
           <div className="ticket-card fade-in-up" style={{ animationDelay: '0.2s' }}>
+            <div className="ticket-badge basic">ОСНОВЕН</div>
             <div className="ticket-header">
               <h3 className="ticket-title">ОНЛАЙН ДОСТЪП</h3>
               <p className="ticket-subtitle">За хората, които не могат да присъстват на живо</p>
             </div>
             <div className="ticket-price">
-              <span className="old-price">47€</span>
+              <span className="old-price">270€</span>
               <span className="current-price">27€</span>
-              <span className="price-note">цената важи до 30.04</span>
             </div>
             <div className="ticket-features">
-              <p className="features-title">Включва:</p>
               <div className="feature-item">
                 <span className="check">✔</span>
                 <span>Излъчване НА ЖИВО на цялото събитие</span>
@@ -59,17 +58,18 @@ const TicketsSection = () => {
 
           {/* Standard Ticket */}
           <div className="ticket-card featured fade-in-up" style={{ animationDelay: '0.3s' }}>
+            <div className="ticket-badge popular">
+              👑 НАЙ-ПОПУЛАРЕН 👑
+            </div>
             <div className="ticket-header">
               <h3 className="ticket-title">СТАНДАРТЕН БИЛЕТ</h3>
               <p className="ticket-subtitle">Пълното преживяване в залата</p>
             </div>
             <div className="ticket-price">
-              <span className="old-price">147€</span>
+              <span className="old-price">452€</span>
               <span className="current-price">80€</span>
-              <span className="price-note">цената важи до 30.04</span>
             </div>
             <div className="ticket-features">
-              <p className="features-title">Всичко, което ти трябва:</p>
               <div className="feature-item">
                 <span className="check">✔</span>
                 <span>Пълен достъп на живо</span>
@@ -102,21 +102,19 @@ const TicketsSection = () => {
 
           {/* VIP Package */}
           <div className="ticket-card vip fade-in-up" style={{ animationDelay: '0.4s' }}>
-            <div className="vip-badge">
+            <div className="ticket-badge vip-badge-top">
               <Crown size={20} />
-              <span>VIP</span>
+              VIP
             </div>
             <div className="ticket-header">
               <h3 className="ticket-title">ВИП ПАКЕТ</h3>
               <p className="ticket-subtitle">Пълна трансформация с индивидуално внимание</p>
             </div>
             <div className="ticket-price">
-              <span className="old-price">247€</span>
+              <span className="old-price">1590€</span>
               <span className="current-price">147€</span>
-              <span className="price-note">цената важи до 30.04</span>
             </div>
             <div className="ticket-features">
-              <p className="features-title">ЕКСКЛУЗИВНИ БОНУСИ:</p>
               <div className="feature-item">
                 <span className="check">✔</span>
                 <span>Всичко от Стандартния пакет</span>
@@ -146,31 +144,6 @@ const TicketsSection = () => {
               ⚠ САМО 10 МЕСТА НАЛИЧНИ
             </div>
           </div>
-        </div>
-
-        {/* Philip info repeat */}
-        <div className="philip-info-repeat fade-in-up" style={{ animationDelay: '0.6s' }}>
-          <h3>Здравей, аз съм Филип Хайвазян!</h3>
-          <p className="subtitle">Експерт по Систематизации на Бизнеси</p>
-          <p className="description">
-            Бизнес консултант с повече от 30 години опит в реалния бизнес, благодарение на който, 
-            имам отговорите за това как да преминете през всякакви трудности и да стигнете там, където желаете!
-          </p>
-          <div className="achievements-list">
-            <p>Визионер на няколко бизнеса и начинания, най-важните от които са:</p>
-            <div className="achievement">
-              <span className="check">✔</span>
-              <span>BOP (виртуални отдели за продажби)</span>
-            </div>
-            <div className="achievement">
-              <span className="check">✔</span>
-              <span>Съучредител и Ръководител на Българския офис-клуб на „Бизнес Бустер" – международна обучаваща и консалтинг компания с централен офис в Ню Йорк</span>
-            </div>
-          </div>
-          <p className="mission">
-            С мисия да променя света към по-добро, помагайки на предприемачи и бизнеси, да внедряват инструментите за управление на бизнеса, 
-            за да са по-хармонични, организирани, ефективни и рентабилни.
-          </p>
         </div>
       </div>
     </section>

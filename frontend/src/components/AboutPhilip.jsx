@@ -9,9 +9,16 @@ const AboutPhilip = () => {
           Кой съм аз и защо да ми вярваш?
         </h2>
         <div className="about-content">
+          <div className="philip-image fade-in-up" style={{ animationDelay: '0.2s' }}>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_biznes-sobstvenici/artifacts/nir6wfop_b3748e66-493e-4060-988d-b4a8acc8bf44.png" 
+              alt="Филип Хайвазиан" 
+              className="philip-photo"
+            />
+          </div>
           <div className="philip-card fade-in-up" style={{ animationDelay: '0.2s' }}>
             <div className="greeting">
-              <h3>Здравей, аз съм Филип Хайвазиян!</h3>
+              <h3>Здравей, аз съм Филип Хайвазиан!</h3>
               <p className="subtitle">Експерт по Систематизации на Бизнеси</p>
             </div>
             <p className="description">
